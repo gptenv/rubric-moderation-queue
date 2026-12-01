@@ -1,0 +1,50 @@
+{
+  "request": {
+    "criteria": [
+      {
+        "id": "evidence",
+        "max_points": 10,
+        "disagreement_points": 2
+      },
+      {
+        "id": "clarity",
+        "max_points": 5,
+        "disagreement_points": 1
+      }
+    ],
+    "first": [
+      {
+        "id": "evidence",
+        "points": 8
+      },
+      {
+        "id": "clarity",
+        "points": 4
+      }
+    ],
+    "second": [
+      {
+        "id": "evidence",
+        "points": 5
+      }
+    ]
+  },
+  "result": {
+    "missing": [
+      {
+        "id": "clarity",
+        "reviewers": [
+          "second"
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "id": "evidence",
+        "first_points": 8,
+        "second_points": 5,
+        "difference": 3
+      }
+    ]
+  }
+}
